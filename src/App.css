@@ -282,7 +282,6 @@
 }
 
 /* 2. Platform & White-Label Card Dropdowns */
-.platform-menu,
 .whitelabel-menu {
   left: 0;
   width: 440px !important;
@@ -1150,20 +1149,6 @@
   font-weight: 700;
   color: #34d399;
   text-transform: uppercase;
-}
-
-.media-info-desc {
-  font-size: 0.84rem;
-  color: var(--text-secondary, #a1a1aa);
-  margin: 0;
-}
-
-.media-info-desc code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  color: #6ee7b7;
-  background: rgba(0, 0, 0, 0.35);
-  padding: 2px 6px;
-  border-radius: 4px;
 }
 
 .btn-media-direct-demo {
@@ -5162,13 +5147,6 @@
   margin-bottom: 32px;
 }
 
-.tab-folder-tag {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.72rem;
-  color: #86efac;
-  opacity: 0.85;
-}
-
 .ecosystem-module-explorer {
   background: rgba(8, 14, 11, 0.7);
   border: 1px solid rgba(34, 197, 94, 0.22);
@@ -5294,16 +5272,6 @@
   justify-content: space-between;
   gap: 6px;
   flex-wrap: wrap;
-}
-
-.summary-folder-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.72rem;
-  color: #a7f3d0;
-  background: rgba(255, 255, 255, 0.05);
-  padding: 2px 6px;
-  border-radius: 4px;
-  width: fit-content;
 }
 
 .summary-actions-split {
