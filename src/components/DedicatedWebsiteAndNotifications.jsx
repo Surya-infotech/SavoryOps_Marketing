@@ -158,16 +158,16 @@ const DedicatedWebsiteAndNotifications = () => {
               <div className="web-feature-item">
                 <span className="check-icon-gold">✓</span>
                 <div>
-                  <strong>Direct Online Table Reservations:</strong>
-                  <p>Guests select party size, calendar date, time slot, and seating area; automatically locks tables on the POS floor plan.</p>
+                  <strong>Visual Floor-Plan Table Reservations &amp; Deposits:</strong>
+                  <p>Guests pick tables on an interactive 2D floor plan with party size, time slot &amp; optional deposits; syncs live to Host &amp; POS.</p>
                 </div>
               </div>
 
               <div className="web-feature-item">
                 <span className="check-icon-gold">✓</span>
                 <div>
-                  <strong>0% Commission Food Ordering Storefront:</strong>
-                  <p>Save restaurants 25%–30% in delivery aggregator cuts with direct takeaway and pickup ordering.</p>
+                  <strong>0% Commission Storefront, Loyalty, Gift Cards &amp; Memberships:</strong>
+                  <p>Save 25%–30% in aggregator fees with Stripe/Razorpay/PayPal checkout, VIP Membership perks, Loyalty Rewards &amp; Cashback Wallets.</p>
                 </div>
               </div>
 

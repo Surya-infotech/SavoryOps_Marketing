@@ -194,7 +194,7 @@ const Navbar = ({ onOpenInquiry }) => {
     {
       icon: '🔍',
       title: 'All-in-One 7-Platform Explorer',
-      desc: 'Search features, 34 reports, 6 staff roles & AWS backend stack',
+      desc: 'Search features, 40 reports, HRMS, loyalty, gift cards & AWS stack',
       path: '/platforms',
       badge: 'Full Spec',
       badgeType: 'emerald'
@@ -661,7 +661,7 @@ const Navbar = ({ onOpenInquiry }) => {
                         <div className="mobile-subitem-main">
                           <span className="mobile-subitem-icon">🔍</span>
                           <div className="mobile-subitem-info">
-                            <span className="mobile-subitem-title">Search All 7 Platforms &amp; 34 Reports</span>
+                            <span className="mobile-subitem-title">Search All 7 Platforms &amp; 40 Reports</span>
                             <span className="mobile-subitem-desc">Interactive technical explorer</span>
                           </div>
                         </div>

@@ -38,23 +38,23 @@ const LicensingPlans = ({ onSelectTier }) => {
               <div className="feature-group-title">INCLUDED IN THIS LICENSE:</div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete Source Code for All 7 Platforms (Super Admin, Owner POS/KDS/ERP, Landing Page, Customer Website, User App, 6-in-1 Crew App &amp; Node.js Server)</span>
+                <span>Complete Source Code for All 7 Platforms (Super Admin, Owner POS/KDS/HRMS/ERP, Landing Page, Customer Website, User App v4.0.6, 6-in-1 Crew App v4.0.6 &amp; Node.js Server)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Dedicated Restaurant Website + Zero-Login Public POS, KDS &amp; 0ms BroadcastChannel Customer Display (CFD)</span>
+                <span>Dedicated Restaurant Website + Zero-Login Public POS/KDS/CFD (0ms Sync) + Interactive 2D Floor Plan &amp; Pay-by-QR Payment Links</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Omnichannel Alerts: Meta WhatsApp Cloud API v21.0, Firebase FCM &amp; Expo Push (30+ Triggers)</span>
+                <span>Built-In HRMS (Shifts, Time Clock, Payroll), VIP Memberships, Loyalty, PIN Gift Cards, Cashback Wallets, Customer 360° &amp; 40 Reports</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Node.js/Express API with 4-Tier MongoDB Multi-DB Isolation, AWS Route 53 Auto-DNS, S3, SNS &amp; Lambda SESv2</span>
+                <span>Node.js/Express API with 4-Tier MongoDB Isolation, AWS Route 53 Auto-DNS, S3/SNS/Lambda, Meta WhatsApp v21.0 &amp; 30+ FCM/Expo Triggers</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete React Native + Expo 58 Mobile Repositories (User App &amp; 6-Role Adaptive Employee App)</span>
+                <span>Complete React Native + Expo 58 Mobile Repositories (v4.0.6 User App &amp; 6-Role Adaptive Crew App w/ HRMS Self-Service)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
@@ -120,7 +120,7 @@ const LicensingPlans = ({ onSelectTier }) => {
               </div>
               <div className="license-feature-item">
                 <span className="check-icon-gold">✓</span>
-                <span><strong>Multi-Gateway Billing Setup</strong> (Razorpay, Stripe &amp; PayPal Sandbox/Live Modes)</span>
+                <span><strong>Multi-Gateway &amp; Pay-by-QR Setup</strong> (Razorpay, Stripe &amp; PayPal Sandbox/Live for SaaS + Merchant Orders &amp; Deposits)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon-gold">✓</span>

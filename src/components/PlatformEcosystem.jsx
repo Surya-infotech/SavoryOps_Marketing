@@ -213,7 +213,7 @@ const PlatformEcosystem = () => {
               </p>
             </div>
             <Link to="/platforms" className="btn-explore-all-platforms">
-              <span>🔍 Search All 7 Platforms &amp; 34 Reports</span>
+              <span>🔍 Search All 7 Platforms &amp; 40 Reports</span>
               <span>&rarr;</span>
             </Link>
           </div>

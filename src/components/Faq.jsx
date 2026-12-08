@@ -5,7 +5,7 @@ const faqs = [
   {
     question: 'What platforms and source code are included in the White-Label License?',
     answer:
-      'You receive 100% unencrypted source code for all 7 platforms: 1) Super Admin Panel (in React 18 & Vite); 2) Owner & Manager Panel (featuring Web POS, Cashier Shifts, Zero-Login Public POS/KOT/Customer Displays, Recipe BOM, Finance, Fixed Assets & 34 Reports); 3) SaaS Landing Page (with SEO clusters, Food Cost Calculator & Owner Onboarding); 4) Dedicated Restaurant Website (with browser QR scanner, Call Waiter & online bookings); 5) Customer Mobile App (in React Native & Expo 58); 6) 6-in-1 Employee Crew App (adapting across Waiter, Cashier, Head Chef, Chef, Host & Delivery Driver); and 7) Core Backend & Cloud Engine (in Node.js & Express with 4-tier MongoDB isolation, AWS Route 53/S3/SNS/Lambda, FCM/Expo Push & Meta WhatsApp Cloud API).'
+      'You receive 100% unencrypted source code for all 7 platforms: 1) Super Admin Panel (in React 18 & Vite); 2) Owner & Manager Panel (featuring Web POS, Cashier Shifts, Pay-by-QR links, Zero-Login Public POS/KOT/Customer Displays, 2D Floor Plan Designer, Built-In HRMS & Payroll, Loyalty, VIP Memberships, PIN Gift Cards, Cashback Wallets, Customer 360° CRM, Recipe BOM, Finance, Fixed Assets & 40 Reports); 3) SaaS Landing Page (with SEO clusters, Food Cost Calculator & Owner Onboarding); 4) Dedicated Restaurant Website (with browser QR scanner, Call Waiter, Loyalty/Gift Cards & Floor-Plan bookings); 5) Customer Mobile App v4.0.6 (in React Native & Expo 58); 6) 6-in-1 Employee Crew App v4.0.6 (adapting across Waiter, Cashier, Head Chef, Chef, Host & Delivery Driver with HRMS Time Clock & Payslips); and 7) Core Backend & Cloud Engine (in Node.js & Express with 4-tier MongoDB isolation, AWS Route 53/S3/SNS/Lambda, FCM/Expo Push, Stripe/Razorpay/PayPal & Meta WhatsApp Cloud API).'
   },
   {
     question: 'Can I rebrand the software 100% with zero attribution to SavoryOps?',
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: 'How do the automated Recipe BOM inventory, Finance & Fixed Assets modules work?',
     answer:
-      'Whenever an order is placed via Web POS, Customer Website, Customer App, or Waiter App, the automated BOM deduction engine deducts exact raw ingredient quantities (including add-on recipes and UOM conversions) from branch stock and records entries in the Stock Ledger while firing low-stock alerts. Owners also get Purchase Orders, inter-branch Stock Transfers, Wastage Adjustments, an Income/Expense Finance Ledger with AP Aging & P&L, Fixed Asset valuation/maintenance/transfers, and 34 built-in reports.'
+      'Whenever an order is placed via Web POS, Customer Website, Customer App, or Waiter App, the automated BOM deduction engine deducts exact raw ingredient quantities (including add-on recipes and UOM conversions) from branch stock and records entries in the Stock Ledger while firing low-stock alerts. Owners also get Built-In HRMS (Shift Templates, Schedules, PIN Time Clock & Automated Payroll), Customer 360° CRM profiles, VIP Memberships, Loyalty Rewards, PIN-protected Gift Cards, Cashback Wallets, Purchase Orders, inter-branch Stock Transfers, Wastage Adjustments, an Income/Expense Finance Ledger with AP Aging & P&L, Fixed Asset valuation/maintenance/transfers, and 40 built-in reports.'
   },
   {
     question: 'How does multi-tenant database isolation & AWS Route 53 automation work?',

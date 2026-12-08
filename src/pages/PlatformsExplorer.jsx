@@ -27,7 +27,7 @@ const PlatformsExplorer = () => {
     navigate(`/platforms/${id}`);
   };
 
-  // Cross-platform search index across modules, highlights, 34 reports, 6 employee roles & backend integrations
+  // Cross-platform search index across modules, highlights, 40 reports, 6 employee roles & backend integrations
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return [];
@@ -186,8 +186,8 @@ const PlatformsExplorer = () => {
             Explore Every Feature Across All <span className="glow-gradient-text">7 SavoryOps Platforms</span>
           </h1>
           <p className="contact-subtitle">
-            Inspect the exact modules, 6 staff mobile roles, 34 built-in owner reports, zero-login KDS/CFD kiosks,
-            and AWS + MongoDB multi-tenant backend included in your unencrypted white-label source code license.
+            Inspect the exact modules, 6 staff mobile roles (v4.0.6), 40 built-in owner reports, HRMS &amp; payroll,
+            loyalty/memberships/gift cards/cashback, 2D floor plans, Pay-by-QR links, zero-login KDS/CFD kiosks, and AWS + MongoDB multi-tenant backend.
           </p>
 
           {/* Search Bar across all 7 platforms */}
@@ -197,7 +197,7 @@ const PlatformsExplorer = () => {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search features, reports, roles, or cloud tools (e.g. Z-Report, Route 53, BOM, Host)..."
+              placeholder="Search features, reports, roles, or tools (e.g. Z-Report, HRMS, Gift Card, Cashback, Floor Plan, Pay-by-QR)..."
               className="explorer-search-input"
               aria-label="Search features across all 7 platforms"
             />
@@ -387,7 +387,7 @@ const PlatformsExplorer = () => {
             </div>
           </div>
 
-          {/* OWNER PANEL SPECIAL: 34 Reports Hub + Zero-Login Kiosks */}
+          {/* OWNER PANEL SPECIAL: 40 Reports Hub + Zero-Login Kiosks */}
           {activePlatform.id === 'owner-panel' && (
             <div className="explorer-specialized-block">
               <div className="sub-section-head">

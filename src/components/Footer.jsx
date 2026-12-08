@@ -200,7 +200,7 @@ const Footer = () => {
             <ul className="footer-links-list">
               <li><Link to="/platforms">7-Platform Feature Explorer</Link></li>
               <li><Link to="/platforms/super-admin">Super Admin SaaS Panel</Link></li>
-              <li><Link to="/platforms/owner-panel">Owner POS, KDS &amp; 34 Reports</Link></li>
+              <li><Link to="/platforms/owner-panel">Owner POS, KDS, HRMS &amp; 40 Reports</Link></li>
               <li><Link to="/platforms/landing-page">SaaS Landing &amp; Onboarding</Link></li>
               <li><Link to="/platforms/customer-website">Dedicated Restaurant Website</Link></li>
               <li><Link to="/platforms/customer-app">Customer Mobile App (iOS/Android)</Link></li>

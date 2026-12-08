@@ -18,7 +18,7 @@ const Hero = ({ onInquire }) => {
         <div className="hero-pill-badge">
           <span className="pill-dot"></span>
           <span>100% Unencrypted Source Code • 7 Complete Codebases Included</span>
-          <span className="pill-tag">v4.0 Ready</span>
+          <span className="pill-tag">v4.0.6 Ready</span>
         </div>
 
         {/* Main Heading */}
@@ -29,8 +29,8 @@ const Hero = ({ onInquire }) => {
         {/* Subtitle */}
         <p className="hero-subtitle">
           Acquire the complete unencrypted source code for <strong>SavoryOps SaaS</strong>—a 7-platform restaurant technology suite:
-          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager Web POS/KDS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
-          <strong> Dedicated Custom-Domain Restaurant Websites</strong>, <strong>Customer QR Mobile App</strong>, <strong>6-in-1 Adaptive Crew App</strong>, and
+          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager Web POS/KDS/HRMS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
+          <strong> Dedicated Custom-Domain Restaurant Websites</strong>, <strong>Customer QR &amp; Loyalty App</strong>, <strong>6-in-1 Adaptive Crew App</strong>, and
           <strong> Multi-Tenant Node.js + AWS Cloud Backend</strong>. Zero royalties, 100% IP ownership, and custom development available on demand.
         </p>
 
@@ -61,9 +61,9 @@ const Hero = ({ onInquire }) => {
             <span className="stat-sub">Admin, Owner POS, Websites, 2 Apps &amp; API</span>
           </div>
           <div className="stat-card">
-            <span className="stat-number">6 Roles · 34 Reports</span>
+            <span className="stat-number">6 Roles · 40 Reports</span>
             <span className="stat-label">Deep Hospitality ERP</span>
-            <span className="stat-sub">Recipe BOM, Finance, Assets, Shifts &amp; KDS</span>
+            <span className="stat-sub">HRMS, Loyalty, Gift Cards, BOM, Finance &amp; Assets</span>
           </div>
           <div className="stat-card">
             <span className="stat-number">$0 Surcharges</span>
@@ -90,7 +90,7 @@ const Hero = ({ onInquire }) => {
               <span className="pulse-indicator"></span>
               <div>
                 <strong>Owner Web POS &amp; 0ms CFD</strong>
-                <p>Station Shifts, KDS &amp; 34 Reports</p>
+                <p>Shifts, Pay-by-QR, HRMS &amp; 40 Reports</p>
               </div>
             </div>
 
@@ -105,8 +105,8 @@ const Hero = ({ onInquire }) => {
             <div className="floating-badge badge-qr">
               <span className="pulse-indicator"></span>
               <div>
-                <strong>QR Ordering &amp; Call Waiter</strong>
-                <p>Dedicated Website + Customer App</p>
+                <strong>QR, Loyalty &amp; Gift Cards</strong>
+                <p>Dedicated Website + Customer App v4.0.6</p>
               </div>
             </div>
 
@@ -140,8 +140,9 @@ const Hero = ({ onInquire }) => {
             <span className="tech-badge">Vite 6–8</span>
             <span className="tech-badge">Node.js + Express 4.22</span>
             <span className="tech-badge">MongoDB Multi-DB</span>
-            <span className="tech-badge">React Native 0.88 + Expo 58</span>
+            <span className="tech-badge">React Native 0.88 + Expo 58 (v4.0.6)</span>
             <span className="tech-badge">BroadcastChannel + FCM/Expo Push</span>
+            <span className="tech-badge">Stripe · Razorpay · PayPal + Pay-by-QR</span>
             <span className="tech-badge">Web Bluetooth ESC/POS</span>
             <span className="tech-badge">AWS Route53 · S3 · SNS · Lambda</span>
             <span className="tech-badge">Meta WhatsApp Cloud API v21</span>

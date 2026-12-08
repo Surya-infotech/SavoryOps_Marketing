@@ -63,7 +63,7 @@ const HomePage = ({ selectedTier, handleSelectTier, handleOpenInquiry }) => {
       {/* Home SEO Head */}
       <SEOHead
         title="SavoryOps - Complete Restaurant Management System | White-Label SaaS & Source Code"
-        description="Transform your restaurant operations with SavoryOps. Complete restaurant management SaaS with cloud POS, kitchen display system (KDS), inventory control, dedicated restaurant websites, automated WhatsApp notifications, and multi-branch analytics."
+        description="Transform your restaurant operations with SavoryOps. Complete white-label restaurant management SaaS with cloud POS, KDS, HRMS & payroll, loyalty, gift cards, cashback wallets, 2D floor plans, Pay-by-QR, dedicated websites, WhatsApp notifications & 40 built-in reports."
         primaryKeyword="Restaurant Management System"
         keywords={[
           'restaurant management system',
@@ -73,6 +73,8 @@ const HomePage = ({ selectedTier, handleSelectTier, handleOpenInquiry }) => {
           'kitchen display system',
           'KDS software',
           'digital KOT',
+          'restaurant HRMS and payroll',
+          'restaurant loyalty and gift cards',
           'restaurant inventory management',
           'food cost calculator',
           'Toast POS alternative',

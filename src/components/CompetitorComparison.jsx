@@ -5,15 +5,15 @@ const DEMO_USER_WEBSITE_URL =
 
 const comparisonRows = [
   {
-    feature: 'Dine-In POS & 2D Floor Plan',
-    savoryOps: '✅ Native 2D Floor Plan, live occupied/available status, table timers, and seat counts',
+    feature: 'Dine-In POS & Interactive 2D Floor Plan',
+    savoryOps: '✅ Drag-and-drop 2D Floor Plan Designer, live occupied/available status, 7-Day × 16-Hour occupancy heatmaps & visual reservation table picker',
     foodlay: '❌ Completely Missing. Only supports Takeaway and Home Delivery',
     tabletrack: '⚠️ Basic table selector; lacks real-time floor status visual zoning'
   },
   {
     feature: 'Dedicated Restaurant Website & Storefront',
     badge: 'Turnkey Asset',
-    savoryOps: '✅ Turnkey dedicated website for every restaurant with custom domain (Auto SSL), direct online table reservations, 0% commission takeaway & delivery ordering, interactive digital menu with dietary tags, and Google Maps locator.',
+    savoryOps: '✅ Turnkey dedicated website per restaurant (Auto SSL), visual floor-plan table reservations w/ deposits, VIP Memberships, Loyalty, Gift Cards, Cashback Wallets, 0% commission ordering & Stripe/Razorpay/PayPal checkout.',
     demoLink: DEMO_USER_WEBSITE_URL,
     demoLinkText: '🚀 Test Live Restaurant Website (Harbour Blue) ↗',
     foodlay: '❌ Single-page template only. No standalone dedicated restaurant websites per client, no online table reservations, and zero custom domain mapping.',
@@ -51,14 +51,14 @@ const comparisonRows = [
     tabletrack: '❌ Requires dedicated desktop PC running 24/7 or pops web print dialog'
   },
   {
-    feature: '6-in-1 Adaptive Staff & Customer Mobile Apps',
-    savoryOps: '✅ Full React Native/Expo source code: Waiter (Call Alerts), Cashier (Shifts & Z-Reports), Head Chef, Chef, Host, Driver + User App',
+    feature: '6-in-1 Staff & Customer Mobile Apps (v4.0.6)',
+    savoryOps: '✅ Full React Native/Expo v4.0.6 code: Waiter (Call Alerts & Guest Insights), Cashier (Shifts, Z-Reports, Gift Cards & Pay-by-QR), Head Chef, Chef, Host (Floor-Plan Bookings), Driver + HRMS Time Clock/Payslips & User App',
     foodlay: '❌ Only generic admin/driver; no waiter, host, head chef or cashier shift tools',
     tabletrack: '❌ Customer & Driver source code withheld behind external paywalls'
   },
   {
-    feature: '34 Built-In Reports, Cashier Shifts & Fixed Assets',
-    savoryOps: '✅ 34 owner reports across Sales, Menu, Dining, Inventory, Finance & Assets + Blind Shift Close, Z-Reports & Before/After Audit Diffs',
+    feature: '40 Built-In Reports, HRMS, Loyalty & Fixed Assets',
+    savoryOps: '✅ 40 owner reports (Sales, Gateways, Coupons, Memberships, Loyalty, Gift Card Liability, Cashback, BOM & Assets) + Built-In HRMS/Payroll, Customer 360° & Audit Diffs',
     foodlay: '❌ Promised in delayed v5.0 update; missing accounting & asset reconciliation',
     tabletrack: '❌ Unstyled raw CSV export only; deleting orders wipes audit trail'
   },

@@ -68,8 +68,8 @@ const superpowers = [
     desc: 'Empower restaurant clients with direct digital QR ordering, takeaway, and delivery, eliminating the punitive 25-30% commissions charged by delivery aggregators.',
     bullets: [
       'Commission-free ordering directly on restaurant’s branded web app',
-      'Built-in delivery driver dispatch mode with GPS navigation',
-      'Direct customer database ownership for SMS & WhatsApp marketing'
+      'Built-in Customer 360°, VIP Memberships, Loyalty, Gift Cards & Cashback',
+      'Direct delivery dispatch mode & Floor-Plan reservations with deposits'
     ]
   },
   {
@@ -77,11 +77,11 @@ const superpowers = [
     title: 'Dedicated Restaurant Website for Each Venue',
     image: '/images/worldwide-partnership.jpg',
     tagline: 'Custom Domain, Online Booking & Storefront',
-    desc: 'Equip every restaurant client with their own dedicated, SEO-optimized website on their custom domain. Includes direct online table bookings, signature dish showcases, and zero-commission ordering.',
+    desc: 'Equip every restaurant client with their own dedicated, SEO-optimized website on their custom domain—complete with visual floor-plan table bookings, VIP Memberships, Loyalty Rewards, Gift Cards, Cashback Wallets & 0% commission ordering.',
     bullets: [
       'Dedicated website with custom domain/subdomain mapping & auto SSL',
-      'Built-in table reservation system with instant WhatsApp confirmation',
-      'Direct delivery & pickup storefront eliminating 30% aggregator fees'
+      'Visual Floor-Plan table reservations with online deposits & WhatsApp confirmation',
+      'Built-in Memberships, Loyalty, Gift Cards, Cashback & Stripe/Razorpay/PayPal checkout'
     ]
   },
   {

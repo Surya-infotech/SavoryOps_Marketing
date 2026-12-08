@@ -22,7 +22,7 @@ const customizationPillars = [
     features: [
       'Hotel PMS Integrations (Opera, Cloudbeds, Mews) for room charge billing',
       'Specialized workflows: Drive-thru timers, buffet weighing, cinema & bowling billing',
-      'Advanced multi-tier customer loyalty, wallet cashback & branded gift card systems'
+      'Custom extensions on top of built-in Loyalty, Memberships, Cashback Wallets & PIN Gift Cards'
     ]
   },
   {
