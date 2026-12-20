@@ -33,10 +33,10 @@ const comparisonRows = [
     tabletrack: '❌ Generic email notifications only; completely missing WhatsApp integration'
   },
   {
-    feature: 'Raw Material Recipe BOM Inventory',
-    savoryOps: '✅ Automated Recipe BOM deducting exact grams/ml of raw ingredients on order creation',
-    foodlay: '❌ None. Only counts finished menu items; no recipe bill of materials',
-    tabletrack: '❌ Finished item deduction only; no sub-ingredient recipe breakdowns'
+    feature: 'Recipe BOM, Stock Counts & Barcode/Scale POS',
+    savoryOps: '✅ Automated Recipe BOM + Physical Stock Counts (blind audits & offline mobile camera scanning) + EAN-13 scale barcodes & tare-weight selling (kg/g/lb)',
+    foodlay: '❌ None. Only counts finished menu items; no recipe BOM, scale barcodes, or stock counts',
+    tabletrack: '❌ Finished item deduction only; no sub-ingredient BOM or mobile stock counts'
   },
   {
     feature: 'Kitchen KOT Privacy (Price-Free)',
@@ -45,14 +45,14 @@ const comparisonRows = [
     tabletrack: '❌ Author confirmed: "Printing without price is not available"'
   },
   {
-    feature: 'Direct Tablet ESC/POS Printing',
-    savoryOps: '✅ Silent Web Bluetooth printing (58mm/80mm ESC/POS & mini Cat 0x5178 printers) + Custom Branch Receipt & KOT Designer',
+    feature: 'Direct ESC/POS & Barcode Label Studio Printing',
+    savoryOps: '✅ Silent Web Bluetooth ESC/POS receipts + Barcode Label Studio (40×30–100×50mm Thermal, ZPL Network Printers & Bluetooth) + Custom Print Designer',
     foodlay: '⚠️ Manual browser dialog; cannot auto-print orders on arrival',
     tabletrack: '❌ Requires dedicated desktop PC running 24/7 or pops web print dialog'
   },
   {
-    feature: '6-in-1 Staff & Customer Mobile Apps (v4.0.6)',
-    savoryOps: '✅ Full React Native/Expo v4.0.6 code: Waiter (Call Alerts & Guest Insights), Cashier (Shifts, Z-Reports, Gift Cards & Pay-by-QR), Head Chef, Chef, Host (Floor-Plan Bookings), Driver + HRMS Time Clock/Payslips & User App',
+    feature: '6-in-1 Staff & Customer Mobile Apps (v4.0.7)',
+    savoryOps: '✅ Full React Native/Expo v4.0.7 code: Waiter (Call Alerts & Guest Insights), Cashier (Barcodes, Weight, Shifts, Z-Reports, Gift Cards & Pay-by-QR), Head Chef, Chef, Host (Floor-Plan Bookings), Driver + Offline Stock Counts, HRMS & User App (Bill Pay & Wallets)',
     foodlay: '❌ Only generic admin/driver; no waiter, host, head chef or cashier shift tools',
     tabletrack: '❌ Customer & Driver source code withheld behind external paywalls'
   },

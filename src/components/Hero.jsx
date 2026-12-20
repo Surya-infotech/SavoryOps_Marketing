@@ -18,7 +18,7 @@ const Hero = ({ onInquire }) => {
         <div className="hero-pill-badge">
           <span className="pill-dot"></span>
           <span>100% Unencrypted Source Code • 7 Complete Codebases Included</span>
-          <span className="pill-tag">v4.0.6 Ready</span>
+          <span className="pill-tag">v4.0.7 Ready</span>
         </div>
 
         {/* Main Heading */}
@@ -29,8 +29,8 @@ const Hero = ({ onInquire }) => {
         {/* Subtitle */}
         <p className="hero-subtitle">
           Acquire the complete unencrypted source code for <strong>SavoryOps SaaS</strong>—a 7-platform restaurant technology suite:
-          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager Web POS/KDS/HRMS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
-          <strong> Dedicated Custom-Domain Restaurant Websites</strong>, <strong>Customer QR &amp; Loyalty App</strong>, <strong>6-in-1 Adaptive Crew App</strong>, and
+          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager Barcode/Scale Web POS, KDS, Stock Counts &amp; HRMS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
+          <strong> Dedicated Custom-Domain Restaurant Websites</strong>, <strong>Customer QR, Wallet &amp; Bill-Pay App</strong>, <strong>6-in-1 Adaptive Crew App</strong>, and
           <strong> Multi-Tenant Node.js + AWS Cloud Backend</strong>. Zero royalties, 100% IP ownership, and custom development available on demand.
         </p>
 
@@ -63,7 +63,7 @@ const Hero = ({ onInquire }) => {
           <div className="stat-card">
             <span className="stat-number">6 Roles · 40 Reports</span>
             <span className="stat-label">Deep Hospitality ERP</span>
-            <span className="stat-sub">HRMS, Loyalty, Gift Cards, BOM, Finance &amp; Assets</span>
+            <span className="stat-sub">Stock Counts, Barcodes, HRMS, Loyalty &amp; Gift Cards</span>
           </div>
           <div className="stat-card">
             <span className="stat-number">$0 Surcharges</span>
@@ -89,8 +89,8 @@ const Hero = ({ onInquire }) => {
             <div className="floating-badge badge-pos">
               <span className="pulse-indicator"></span>
               <div>
-                <strong>Owner Web POS &amp; 0ms CFD</strong>
-                <p>Shifts, Pay-by-QR, HRMS &amp; 40 Reports</p>
+                <strong>Owner Barcode POS &amp; 0ms CFD</strong>
+                <p>Scale/Tare, Split-Tender, Stock Counts &amp; 40 Reports</p>
               </div>
             </div>
 
@@ -98,15 +98,15 @@ const Hero = ({ onInquire }) => {
               <span className="pulse-indicator pulse-amber"></span>
               <div>
                 <strong>Zero-Login Public KDS</strong>
-                <p>Deal Sub-Item Split &amp; Bluetooth Print</p>
+                <p>Deal Split, ZPL/BT Labels &amp; ESC/POS Print</p>
               </div>
             </div>
 
             <div className="floating-badge badge-qr">
               <span className="pulse-indicator"></span>
               <div>
-                <strong>QR, Loyalty &amp; Gift Cards</strong>
-                <p>Dedicated Website + Customer App v4.0.6</p>
+                <strong>QR, Wallets &amp; Bill Pay</strong>
+                <p>Dedicated Website + Customer App v4.0.7</p>
               </div>
             </div>
 
@@ -140,10 +140,10 @@ const Hero = ({ onInquire }) => {
             <span className="tech-badge">Vite 6–8</span>
             <span className="tech-badge">Node.js + Express 4.22</span>
             <span className="tech-badge">MongoDB Multi-DB</span>
-            <span className="tech-badge">React Native 0.88 + Expo 58 (v4.0.6)</span>
+            <span className="tech-badge">React Native 0.88 + Expo 58 (v4.0.7)</span>
             <span className="tech-badge">BroadcastChannel + FCM/Expo Push</span>
             <span className="tech-badge">Stripe · Razorpay · PayPal + Pay-by-QR</span>
-            <span className="tech-badge">Web Bluetooth ESC/POS</span>
+            <span className="tech-badge">USB/Camera Barcodes + ZPL &amp; Bluetooth ESC/POS</span>
             <span className="tech-badge">AWS Route53 · S3 · SNS · Lambda</span>
             <span className="tech-badge">Meta WhatsApp Cloud API v21</span>
           </div>

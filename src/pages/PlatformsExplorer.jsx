@@ -186,8 +186,8 @@ const PlatformsExplorer = () => {
             Explore Every Feature Across All <span className="glow-gradient-text">7 SavoryOps Platforms</span>
           </h1>
           <p className="contact-subtitle">
-            Inspect the exact modules, 6 staff mobile roles (v4.0.6), 40 built-in owner reports, HRMS &amp; payroll,
-            loyalty/memberships/gift cards/cashback, 2D floor plans, Pay-by-QR links, zero-login KDS/CFD kiosks, and AWS + MongoDB multi-tenant backend.
+            Inspect the exact modules, 6 staff mobile roles (v4.0.7), 40 built-in owner reports, Barcode/Scale POS &amp; Label Studio,
+            Offline Physical Stock Counts, HRMS &amp; payroll, loyalty/memberships/gift cards/cashback, 2D floor plans, Pay-by-QR, and AWS + MongoDB backend.
           </p>
 
           {/* Search Bar across all 7 platforms */}
@@ -197,7 +197,7 @@ const PlatformsExplorer = () => {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search features, reports, roles, or tools (e.g. Z-Report, HRMS, Gift Card, Cashback, Floor Plan, Pay-by-QR)..."
+              placeholder="Search features, reports, roles, or tools (e.g. Stock Count, Barcode, ZPL, HRMS, Cashback, Pay-by-QR)..."
               className="explorer-search-input"
               aria-label="Search features across all 7 platforms"
             />

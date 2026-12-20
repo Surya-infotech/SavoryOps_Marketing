@@ -16,9 +16,9 @@ const InteractiveFlow = () => {
             How All <span className="glow-gradient-text">7 Platforms Work Together</span> in Real Time
           </h2>
           <p className="section-description">
-            Follow a single hospitality lifecycle across every codebase—from Guest QR, Floor-Plan Bookings &amp; Loyalty/Gift Cards,
-            through multi-DB Route 53 routing, KOT deal splitting, 0ms CFD &amp; Pay-by-QR, Recipe BOM &amp; HRMS Payroll,
-            WhatsApp delivery receipts, to 40 Owner Reports &amp; Super Admin MRR.
+            Follow a single hospitality lifecycle across every codebase—from Guest QR, Floor-Plan Bookings &amp; Wallets,
+            through multi-DB Route 53 &amp; Module Gates, KOT splitting, Barcode/Scale POS, 0ms CFD &amp; Label Studio,
+            Offline Stock Counts &amp; HRMS Payroll, to WhatsApp receipts, 40 Reports &amp; Super Admin MRR.
           </p>
         </div>
 

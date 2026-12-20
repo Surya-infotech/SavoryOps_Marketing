@@ -63,11 +63,13 @@ const HomePage = ({ selectedTier, handleSelectTier, handleOpenInquiry }) => {
       {/* Home SEO Head */}
       <SEOHead
         title="SavoryOps - Complete Restaurant Management System | White-Label SaaS & Source Code"
-        description="Transform your restaurant operations with SavoryOps. Complete white-label restaurant management SaaS with cloud POS, KDS, HRMS & payroll, loyalty, gift cards, cashback wallets, 2D floor plans, Pay-by-QR, dedicated websites, WhatsApp notifications & 40 built-in reports."
+        description="Transform your restaurant operations with SavoryOps. Complete white-label restaurant management SaaS with barcode & tare-weight POS, Label Studio, offline physical stock counts, KDS, HRMS & payroll, loyalty, gift cards, cashback wallets, 2D floor plans, Pay-by-QR, dedicated websites, WhatsApp notifications & 40 built-in reports."
         primaryKeyword="Restaurant Management System"
         keywords={[
           'restaurant management system',
           'restaurant POS system',
+          'POS barcode and weight scale',
+          'physical stock count restaurant app',
           'dedicated restaurant website',
           'restaurant whatsapp notifications',
           'kitchen display system',

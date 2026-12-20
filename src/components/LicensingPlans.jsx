@@ -38,15 +38,15 @@ const LicensingPlans = ({ onSelectTier }) => {
               <div className="feature-group-title">INCLUDED IN THIS LICENSE:</div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete Source Code for All 7 Platforms (Super Admin, Owner POS/KDS/HRMS/ERP, Landing Page, Customer Website, User App v4.0.6, 6-in-1 Crew App v4.0.6 &amp; Node.js Server)</span>
+                <span>Complete Source Code for All 7 Platforms (Super Admin, Owner Barcode/Scale POS/KDS/HRMS/ERP, Landing Page, Customer Website, User App v4.0.7, 6-in-1 Crew App v4.0.7 &amp; Node.js Server)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Dedicated Restaurant Website + Zero-Login Public POS/KDS/CFD (0ms Sync) + Interactive 2D Floor Plan &amp; Pay-by-QR Payment Links</span>
+                <span>Dedicated Restaurant Website (w/ OrderPayBillModal &amp; Cashback Wallet) + Zero-Login Public POS/KDS/CFD (0ms Sync) + 2D Floor Plan &amp; Pay-by-QR</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Built-In HRMS (Shifts, Time Clock, Payroll), VIP Memberships, Loyalty, PIN Gift Cards, Cashback Wallets, Customer 360° &amp; 40 Reports</span>
+                <span>USB/Camera Barcodes, EAN-13 Scale &amp; Tare Weight, Label Studio (Thermal/ZPL/BT), Offline Stock Counts, HRMS, Loyalty, Gift Cards &amp; 40 Reports</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
@@ -54,7 +54,7 @@ const LicensingPlans = ({ onSelectTier }) => {
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete React Native + Expo 58 Mobile Repositories (v4.0.6 User App &amp; 6-Role Adaptive Crew App w/ HRMS Self-Service)</span>
+                <span>Complete React Native + Expo 58 Mobile Repositories (v4.0.7 User App &amp; 6-Role Crew App w/ Offline Stock Counts, Barcodes &amp; HRMS)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
