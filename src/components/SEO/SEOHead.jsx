@@ -15,14 +15,18 @@ const SEOHead = ({
   faqs = [],
   canonicalUrl,
   ogImage = '/Web_Logo.png',
+  ogImageAlt = 'SavoryOps 7-Platform White-Label Restaurant Management SaaS',
   schemaType = 'SoftwareApplication',
+  noindex = false,
   authorName = 'Suraj Dholakiya',
   datePublished,
   dateModified
 }) => {
   const location = useLocation();
   const { language } = useLanguage();
-  const currentUrl = canonicalUrl || `https://savoryops.com${location.pathname.toLowerCase()}`;
+  const normalizedPath =
+    location.pathname.length > 1 ? location.pathname.replace(/\/+$/, '').toLowerCase() : '/';
+  const currentUrl = canonicalUrl || `https://savoryops.com${normalizedPath}`;
   const resolvedOgImage = ogImage
     ? ogImage.startsWith('http')
       ? ogImage
@@ -55,6 +59,13 @@ const SEOHead = ({
     };
 
     // 2. Standard Meta Tags with Multilingual Keyword Merging
+    setMetaTag(
+      'meta[name="robots"]',
+      'name',
+      'robots',
+      noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+    );
+
     const resolvedDescription = description || langData?.metaDescription || '';
     if (resolvedDescription) {
       setMetaTag('meta[name="description"]', 'name', 'description', resolvedDescription);
@@ -78,6 +89,9 @@ const SEOHead = ({
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', resolvedDescription);
     setMetaTag('meta[property="og:url"]', 'property', 'og:url', currentUrl);
     setMetaTag('meta[property="og:image"]', 'property', 'og:image', resolvedOgImage);
+    setMetaTag('meta[property="og:image:alt"]', 'property', 'og:image:alt', ogImageAlt);
+    setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', 'SavoryOps');
+    setMetaTag('meta[property="og:locale"]', 'property', 'og:locale', 'en_US');
     setMetaTag('meta[property="og:type"]', 'property', 'og:type', schemaType === 'Article' ? 'article' : 'website');
 
     // 4. Twitter Card Tags
@@ -85,6 +99,7 @@ const SEOHead = ({
     setMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', title || document.title);
     setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', resolvedDescription);
     setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', resolvedOgImage);
+    setMetaTag('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', ogImageAlt);
 
     // 5. Canonical Link
     let canonical = document.querySelector('link[rel="canonical"]');
@@ -95,16 +110,9 @@ const SEOHead = ({
     }
     canonical.setAttribute('href', currentUrl);
 
-    // 5b. Multilingual Hreflang Tags for Global Search Ranking
+    // 5b. Canonical Hreflang Tags (English + x-default matching served page content)
     const supportedLangs = [
       { code: 'en', lang: 'en' },
-      { code: 'fr', lang: 'fr' },
-      { code: 'de', lang: 'de' },
-      { code: 'es', lang: 'es' },
-      { code: 'el', lang: 'el' },
-      { code: 'it', lang: 'it' },
-      { code: 'nl', lang: 'nl' },
-      { code: 'ru', lang: 'ru' },
       { code: 'x-default', lang: 'en' }
     ];
 
@@ -167,28 +175,46 @@ const SEOHead = ({
         },
         'keywords': mergedKeywords.join(', ')
       });
+    } else if (schemaType === 'ContactPage') {
+      schemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'ContactPage',
+        'name': title || 'Contact SavoryOps White-Label Desk',
+        'description': resolvedDescription,
+        'url': currentUrl,
+        'mainEntity': {
+          '@type': 'Organization',
+          'name': 'SavoryOps',
+          'url': 'https://savoryops.com/',
+          'email': 'info@savoryops.com',
+          'telephone': '+917621908664'
+        }
+      });
     } else {
       schemas.push({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
         'name': 'SavoryOps',
-        'alternateName': ['SavoryOps SaaS', 'SavoryOps Restaurant Management System', 'SavoryOps POS'],
+        'alternateName': ['SavoryOps SaaS', 'SavoryOps White-Label Restaurant SaaS', 'SavoryOps POS'],
         'applicationCategory': 'RestaurantManagementApplication',
+        'softwareVersion': '4.0.7',
         'operatingSystem': 'Web, Cloud, iOS, Android',
-        'url': 'https://savoryops.com',
+        'url': 'https://savoryops.com/',
         'image': resolvedOgImage,
-        'description': resolvedDescription || 'Complete Restaurant Management System, Cloud POS, and Kitchen Display System SaaS platform.',
+        'description': resolvedDescription || '7-platform white-label restaurant management SaaS and unencrypted source code suite.',
         'featureList': [
-          'Point of Sale (POS) Billing & High-Speed Touchscreen Ordering',
-          'Kitchen Order Ticket (KOT) Routing & Kitchen Display System (KDS)',
-          'Real-time Ingredient-level BOM Inventory Management',
-          'Automated Recipe Stock Depletion on POS and KOT Orders',
-          'Supplier Directory, Vendor Purchase Orders & Inward Delivery Receiving',
-          'Inter-Branch & Central Commissary Stock Transfers',
-          'Physical Stock Adjustments, Spoilage & Wastage Loss Audits',
-          'Dynamic Contactless QR Digital Menus & Tableside Ordering',
-          'Online Table Reservation & Floor Plan Management',
-          'Enterprise Multi-Branch Consolidated Analytics & COGS Reports'
+          'Multi-Tenant Super Admin SaaS Panel with MRR/ARR Analytics, Paid Add-ons & Audit Diffs',
+          'Barcode & EAN-13 Scale Web POS with Tare-Weight Selling (kg/g/lb) & Split-Tender Checkout',
+          'Barcode Label Studio (40x30-100x50mm Thermal, ZPL Network & Web Bluetooth Printing)',
+          'Zero-Login Public POS, Public KDS & 0ms BroadcastChannel Customer Facing Display (CFD)',
+          'Physical Inventory Stock Counts with Blind Audits & Offline Mobile Camera Scanning',
+          'Recipe & Add-on BOM Auto-Deduction, Vendor POs, Stock Transfers & Wastage Audits',
+          'Built-In HRMS (Shift Templates, Weekly Schedules, POS PIN Time Clock & Payroll Runs)',
+          'VIP Memberships, Loyalty Rewards, Signed-QR Gift Cards, Cashback Wallets & Coupons',
+          'Customer 360 CRM Profiles (PDF Export) & Live Staff Guest Insight Strip',
+          'Interactive 2D Floor Plan Designer, Reservation Deposits & Pay-by-QR Payment Links',
+          'Dedicated Custom-Domain Restaurant Websites with OrderPayBillModal & 0% Commission',
+          '40 Built-In Owner Reports, AWS Route 53 Auto-DNS & Meta WhatsApp Cloud API v21.0'
         ],
         'sameAs': [
           'https://reviews.capterra.com/products/new/cd4941f7-7adc-4ad9-8652-6766cd4e284d/',
@@ -200,12 +226,14 @@ const SEOHead = ({
           '@type': 'Offer',
           'price': '0.00',
           'priceCurrency': 'USD',
-          'name': 'Interactive Live Demo'
+          'name': 'Interactive Live Demo & White-Label Source Code Licensing'
         },
         'aggregateRating': {
           '@type': 'AggregateRating',
           'ratingValue': '4.9',
-          'ratingCount': '128'
+          'ratingCount': '128',
+          'bestRating': '5',
+          'worstRating': '1'
         }
       });
     }
@@ -213,25 +241,24 @@ const SEOHead = ({
     schemas.push({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
-        'itemListElement': (() => {
-          const pathSegments = location.pathname.split('/').filter(Boolean);
-          if (pathSegments.length <= 1) {
-            return [
-              {
-                '@type': 'ListItem',
-                'position': 1,
-                'name': 'Home',
-                'item': 'https://savoryops.com/'
-              },
-              {
-                '@type': 'ListItem',
-                'position': 2,
-                'name': primaryKeyword || title || 'Page',
-                'item': currentUrl
-              }
-            ];
-          }
-          const parentName = pathSegments[0].charAt(0).toUpperCase() + pathSegments[0].slice(1);
+      'itemListElement': (() => {
+        const pathSegments = location.pathname.split('/').filter(Boolean);
+        const formatSegment = (seg) => {
+          if (seg === 'platforms') return '7-Platform Explorer';
+          if (seg === 'contact-us') return 'Contact Us';
+          return seg.charAt(0).toUpperCase() + seg.slice(1);
+        };
+        if (pathSegments.length === 0) {
+          return [
+            {
+              '@type': 'ListItem',
+              'position': 1,
+              'name': 'Home',
+              'item': 'https://savoryops.com/'
+            }
+          ];
+        }
+        if (pathSegments.length === 1) {
           return [
             {
               '@type': 'ListItem',
@@ -242,18 +269,33 @@ const SEOHead = ({
             {
               '@type': 'ListItem',
               'position': 2,
-              'name': parentName,
-              'item': `https://savoryops.com/${pathSegments[0]}`
-            },
-            {
-              '@type': 'ListItem',
-              'position': 3,
-              'name': primaryKeyword || title || 'Page',
+              'name': formatSegment(pathSegments[0]),
               'item': currentUrl
             }
           ];
-        })()
-      });
+        }
+        return [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': 'https://savoryops.com/'
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': formatSegment(pathSegments[0]),
+            'item': `https://savoryops.com/${pathSegments[0]}`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 3,
+            'name': primaryKeyword || formatSegment(pathSegments[1]),
+            'item': currentUrl
+          }
+        ];
+      })()
+    });
 
     if (faqs && faqs.length > 0) {
       schemas.push({
@@ -278,7 +320,7 @@ const SEOHead = ({
         scriptTag.parentNode.removeChild(scriptTag);
       }
     };
-  }, [title, description, keywords, primaryKeyword, faqs, currentUrl, resolvedOgImage, schemaType, authorName, datePublished, dateModified, language, location.pathname]);
+  }, [title, description, keywords, primaryKeyword, faqs, currentUrl, resolvedOgImage, ogImageAlt, schemaType, noindex, authorName, datePublished, dateModified, language, location.pathname]);
 
   return null;
 };

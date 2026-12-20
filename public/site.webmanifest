@@ -1,11 +1,11 @@
 {
-  "name": "SavoryOps - Complete Restaurant Management System",
+  "name": "SavoryOps - White-Label Restaurant Tech SaaS & Source Code",
   "short_name": "SavoryOps",
-  "description": "Transform your restaurant operations with our comprehensive management platform",
+  "description": "7-platform white-label restaurant management SaaS and unencrypted source code suite (v4.0.7).",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#8AB17D",
+  "background_color": "#090e0b",
+  "theme_color": "#028802",
   "orientation": "portrait-primary",
   "icons": [
     {

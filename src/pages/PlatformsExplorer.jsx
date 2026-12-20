@@ -136,27 +136,50 @@ const PlatformsExplorer = () => {
   );
 
   const seoTitle = platformId
-    ? `${activePlatform.name} | SavoryOps 7-Platform Explorer`
-    : '7-Platform Architecture & Complete Feature Explorer | SavoryOps White-Label SaaS';
+    ? `${activePlatform.name} — White-Label Source Code & Specs | SavoryOps`
+    : '7-Platform White-Label Restaurant SaaS & Source Code Explorer | SavoryOps v4.0.7';
 
   const seoDescription = platformId
     ? `${activePlatform.tagline}. ${activePlatform.description}`
-    : 'Inspect every feature, module, role, report, and cloud integration across all 7 SavoryOps SaaS platforms: Super Admin, Owner POS, SaaS Landing Page, Customer Website, Customer App, 6-in-1 Employee App, and Node.js/AWS Backend.';
+    : 'Explore all 7 unencrypted SavoryOps v4.0.7 codebases: Super Admin, Owner Barcode/Scale POS & Offline Stock Counts, HRMS, Loyalty/Gift Cards, Dedicated Website, Customer & 6-in-1 Crew Apps, and Node.js/AWS Backend.';
+
+  const seoCanonical = platformId
+    ? `https://savoryops.com/platforms/${activePlatform.id}`
+    : 'https://savoryops.com/platforms';
+
+  const platformFaqs = useMemo(
+    () => [
+      {
+        question: `What is included in the SavoryOps ${activePlatform.shortName} source code?`,
+        answer: `${activePlatform.description} Key highlights include: ${activePlatform.highlights.slice(0, 3).join('; ')}.`
+      },
+      {
+        question: `Can I white-label and customize ${activePlatform.shortName} under my own brand?`,
+        answer:
+          'Yes. All 7 SavoryOps codebases are delivered 100% unencrypted with perpetual commercial rights, zero royalties, custom domain/Route 53 support, 18 built-in languages (+ RTL), and optional bespoke engineering.'
+      }
+    ],
+    [activePlatform]
+  );
 
   return (
     <main className="platforms-explorer-page">
       <SEOHead
         title={seoTitle}
         description={seoDescription}
-        primaryKeyword={`${activePlatform.name} Restaurant SaaS`}
+        primaryKeyword={platformId ? activePlatform.name : '7-Platform Restaurant SaaS Architecture'}
+        canonicalUrl={seoCanonical}
+        ogImage={activePlatform.image}
+        ogImageAlt={`${activePlatform.name} architecture preview`}
+        faqs={platformFaqs}
         keywords={[
           'SavoryOps platforms',
-          'restaurant management source code',
-          'multi-tenant restaurant POS architecture',
-          'restaurant super admin panel',
-          'restaurant owner POS KDS',
-          'waiter cashier chef host driver app',
-          'white label restaurant SaaS',
+          'white label restaurant SaaS source code',
+          activePlatform.name,
+          ...activePlatform.techStack,
+          'barcode scale POS stock counts',
+          'waiter cashier chef host driver app v4.0.7',
+          '40 built-in restaurant reports'
         ]}
       />
 
@@ -339,6 +362,8 @@ const PlatformsExplorer = () => {
                   src={activePlatform.image}
                   alt={`${activePlatform.name} preview`}
                   className="showcase-img"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="media-overlay-badge">
                   <span className="pulse-indicator"></span>

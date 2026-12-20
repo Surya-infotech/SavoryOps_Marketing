@@ -84,6 +84,8 @@ const Hero = ({ onInquire }) => {
               src="/images/hero-ecosystem.jpg"
               alt="SavoryOps Complete 7-Platform White-Label SaaS Ecosystem"
               className="hero-main-img"
+              fetchPriority="high"
+              decoding="async"
             />
             {/* Overlay Glass Tags */}
             <div className="floating-badge badge-pos">

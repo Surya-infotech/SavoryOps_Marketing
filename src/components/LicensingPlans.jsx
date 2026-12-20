@@ -160,7 +160,7 @@ const LicensingPlans = ({ onSelectTier }) => {
         {/* Global Partnership Strip */}
         <div className="partnership-banner glass-panel">
           <div className="partnership-img-wrapper">
-            <img src="/images/worldwide-partnership.jpg" alt="Worldwide Agency Partnership" className="partnership-img" />
+            <img src="/images/worldwide-partnership.jpg" alt="Worldwide Agency Partnership" className="partnership-img" loading="lazy" decoding="async" />
           </div>
           <div className="partnership-info">
             <span className="badge-gold">Bespoke Engineering &amp; Custom Code Development</span>

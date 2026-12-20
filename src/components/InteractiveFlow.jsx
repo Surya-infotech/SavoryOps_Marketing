@@ -97,6 +97,8 @@ const InteractiveFlow = () => {
                   src={currentStep.image}
                   alt={currentStep.title}
                   className="flow-img"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="flow-caption-overlay">
                   <strong>{currentStep.platformTag}</strong>

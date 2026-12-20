@@ -1,67 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>SavoryOps - Product Updates &amp; Releases</title>
+    <title>SavoryOps - White-Label Restaurant SaaS &amp; v4.0.7 Product Releases</title>
     <link>https://savoryops.com/</link>
-    <description>Latest product releases, feature updates, and improvements from SavoryOps Restaurant Management System SaaS.</description>
+    <description>Latest platform releases, architecture modules, and white-label hospitality updates from SavoryOps SaaS (v4.0.7).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Sep 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:30:00 GMT</lastBuildDate>
     <atom:link href="https://savoryops.com/rss.xml" rel="self" type="application/rss+xml" />
 
     <item>
-      <title>What is a Kitchen Order Ticket (KOT) in Restaurants? Meaning, Workflow &amp; System Guide</title>
-      <link>https://savoryops.com/blog/what-is-a-kitchen-order-ticket-kot</link>
-      <guid isPermaLink="true">https://savoryops.com/blog/what-is-a-kitchen-order-ticket-kot</guid>
-      <pubDate>Sat, 26 Sep 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[What is KOT in a restaurant? Discover KOT meaning, KOT vs BOT differences, paper vs digital KOT systems, void audits, and modern kitchen order ticket apps.]]></description>
+      <title>SavoryOps v4.0.7: Barcode &amp; EAN-13 Scale POS, Label Studio &amp; Offline Stock Counts</title>
+      <link>https://savoryops.com/platforms/owner-panel</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/owner-panel#v407-barcodes-stock-counts</guid>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[Introduces USB/camera barcode scanning, EAN-13 scale parsing, tare-weight selling (kg/g/lb), ZPL/Bluetooth Barcode Label Studio, and blind-permission Physical Stock Counts with offline mobile camera scanning in Employee App v4.0.7.]]></description>
     </item>
 
     <item>
-      <title>Top 5 Toast POS Alternatives in 2026: Compare Hardware, Fees &amp; Features</title>
-      <link>https://savoryops.com/blog/best-toast-pos-alternatives</link>
-      <guid isPermaLink="true">https://savoryops.com/blog/best-toast-pos-alternatives</guid>
-      <pubDate>Thu, 22 Jan 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Compare the best independent, hardware-agnostic restaurant POS systems without locked processing rates or proprietary hardware penalties.]]></description>
+      <title>Post-Order Dine-In Bill Pay (OrderPayBillModal) &amp; Dedicated Cashback Wallets</title>
+      <link>https://savoryops.com/platforms/customer-website</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/customer-website#order-pay-bill-wallets</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Guests on Dedicated Restaurant Websites and Customer Mobile App v4.0.7 can now settle open dine-in bills directly using Membership Perks, Coupons, Loyalty Rewards, Signed-QR Gift Cards, Cashback Wallets, and Stripe/Razorpay/PayPal.]]></description>
     </item>
 
     <item>
-      <title>How to Calculate Restaurant Food Cost Percentage: Formulas &amp; Benchmarks</title>
-      <link>https://savoryops.com/blog/how-to-calculate-food-cost-percentage</link>
-      <guid isPermaLink="true">https://savoryops.com/blog/how-to-calculate-food-cost-percentage</guid>
-      <pubDate>Tue, 03 Feb 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Complete step-by-step mathematical guide to period COGS equations, plate-level recipe costing, and QSR vs fine dining target benchmarks.]]></description>
+      <title>6-in-1 Employee Crew App v4.0.7: Guest Insights, Pay-by-QR &amp; HRMS Self-Service</title>
+      <link>https://savoryops.com/platforms/employee-app</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/employee-app#v407-crew-app</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Adapts across Waiter, Cashier, Head Chef, Chef, Host, and Delivery Driver with Customer 360 Guest Insights, Pay-by-QR links, POS Gift Card issuance, Floor-Plan Reservations, Time Clock, Schedules, and Payslips.]]></description>
     </item>
 
     <item>
-      <title>The Complete Restaurant Inventory Management Guide: Cut Spoilage &amp; Costs</title>
-      <link>https://savoryops.com/blog/restaurant-inventory-management-guide</link>
-      <guid isPermaLink="true">https://savoryops.com/blog/restaurant-inventory-management-guide</guid>
-      <pubDate>Tue, 10 Feb 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Turn walk-in coolers into profit centers using perpetual digital stock tracking, automated recipe depletion, and FIFO discipline.]]></description>
+      <title>40 Built-In Owner Reports, 7-Day Table Heatmaps &amp; Customer 360 CRM</title>
+      <link>https://savoryops.com/platforms/owner-panel</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/owner-panel#40-reports-customer-360</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Adds Gateway Transactions, Coupon Usage, Membership, Loyalty, Gift Card Liability, and Cashback Wallet reports alongside 7-Day x 16-Hour Table Occupancy Heatmaps and 1-click Customer 360 PDF exports.]]></description>
     </item>
 
     <item>
-      <title>SavoryOps Cloud POS &amp; Real-Time Kitchen Display System (KDS) Released</title>
-      <link>https://savoryops.com/upcoming-features</link>
-      <guid isPermaLink="true">https://savoryops.com/upcoming-features#kds-pos-release</guid>
-      <pubDate>Fri, 21 Aug 2026 06:00:00 GMT</pubDate>
-      <description><![CDATA[Experience lightning-fast table billing, automated kitchen order ticket (KOT) routing, real-time inventory deduction, and multi-station synchronization on SavoryOps.]]></description>
-    </item>
-
-    <item>
-      <title>Automated Staff Scheduling, Tips Management &amp; Gratuity Handling</title>
-      <link>https://savoryops.com/upcoming-features</link>
-      <guid isPermaLink="true">https://savoryops.com/upcoming-features#hrm-tips-management</guid>
-      <pubDate>Mon, 17 Aug 2026 10:00:00 GMT</pubDate>
-      <description><![CDATA[New HRM module featuring role-based permission control, biometric attendance tracking, shift scheduling, and smart tip pool distribution.]]></description>
-    </item>
-
-    <item>
-      <title>Customer Loyalty Rewards, Gift Coupons &amp; Split Bill Checkout</title>
-      <link>https://savoryops.com/upcoming-features</link>
-      <guid isPermaLink="true">https://savoryops.com/upcoming-features#loyalty-rewards</guid>
-      <pubDate>Sat, 01 Aug 2026 08:30:00 GMT</pubDate>
-      <description><![CDATA[Boost guest retention with tiered membership rewards, digital promo vouchers, automated referral incentives, and split payment checkout at tables.]]></description>
+      <title>Multi-Tenant Super Admin Panel &amp; Node.js AWS Cloud Core Architecture</title>
+      <link>https://savoryops.com/platforms/super-admin</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/super-admin#saas-governance</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Live MRR/ARR/NRR analytics, 1-click tenant impersonation, paid add-ons, PDF tax invoices, Before/After audit diffs, AWS Route 53 auto-DNS, and Meta WhatsApp Cloud API v21.0 notifications.]]></description>
     </item>
   </channel>
 </rss>

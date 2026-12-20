@@ -97,15 +97,17 @@ const ContactUs = () => {
   return (
     <main className="contact-page-wrapper">
       <SEOHead
-        title="Contact Us | SavoryOps Restaurant Management SaaS & Source Code"
-        description="Get in touch with the SavoryOps team. Reach out for White-Label SaaS licensing, full unencrypted source code acquisition, technical demonstrations, and custom feature engineering."
-        primaryKeyword="Contact SavoryOps Restaurant POS"
+        title="Contact SavoryOps | White-Label Restaurant SaaS & Source Code Licensing"
+        description="Contact the SavoryOps engineering and licensing desk for 7-platform unencrypted restaurant SaaS source code (v4.0.7), 48-hour turnkey cloud setup, live architecture walkthroughs, and custom feature engineering."
+        primaryKeyword="Contact SavoryOps White-Label Desk"
+        canonicalUrl="https://savoryops.com/contact-us"
+        schemaType="ContactPage"
         keywords={[
           'contact savoryops',
-          'restaurant management software support',
-          'white label restaurant pos inquiry',
-          'pos source code consultation',
-          'savoryops customer care'
+          'white label restaurant pos source code',
+          'restaurant saas turnkey setup',
+          'bespoke restaurant software development',
+          'savoryops technical demo'
         ]}
       />
 

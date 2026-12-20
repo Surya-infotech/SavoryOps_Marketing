@@ -120,7 +120,7 @@ const WhiteLabelSuperpowers = () => {
           {superpowers.map((sp, idx) => (
             <div key={idx} className="superpower-card glass-panel-interactive">
               <div className="sp-img-wrapper">
-                <img src={sp.image} alt={sp.title} className="sp-img" />
+                <img src={sp.image} alt={sp.title} className="sp-img" loading="lazy" decoding="async" />
                 <span className="sp-icon-badge">{sp.icon}</span>
               </div>
               <div className="sp-body">

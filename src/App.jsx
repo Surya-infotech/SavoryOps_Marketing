@@ -22,6 +22,7 @@ import LicensingPlans from './components/LicensingPlans';
 import CustomizationServices from './components/CustomizationServices';
 import InquiryForm from './components/InquiryForm';
 import Faq from './components/Faq';
+import { WHITE_LABEL_FAQS } from './data/platformsData';
 import Footer from './components/Footer';
 import ContactUs from './pages/ContactUs';
 import PlatformsExplorer from './pages/PlatformsExplorer';
@@ -53,7 +54,13 @@ const ExternalRedirectToProductSite = () => {
   useEffect(() => {
     window.location.replace(`https://website.savoryops.com${location.pathname}${location.search}`);
   }, [location]);
-  return null;
+  return (
+    <SEOHead
+      title="Redirecting to SavoryOps Product Website"
+      canonicalUrl={`https://website.savoryops.com${location.pathname}`}
+      noindex
+    />
+  );
 };
 
 /** Main Landing Page with White-Label Marketing Modules & SEO Head */
@@ -62,26 +69,29 @@ const HomePage = ({ selectedTier, handleSelectTier, handleOpenInquiry }) => {
     <main>
       {/* Home SEO Head */}
       <SEOHead
-        title="SavoryOps - Complete Restaurant Management System | White-Label SaaS & Source Code"
-        description="Transform your restaurant operations with SavoryOps. Complete white-label restaurant management SaaS with barcode & tare-weight POS, Label Studio, offline physical stock counts, KDS, HRMS & payroll, loyalty, gift cards, cashback wallets, 2D floor plans, Pay-by-QR, dedicated websites, WhatsApp notifications & 40 built-in reports."
-        primaryKeyword="Restaurant Management System"
+        title="SavoryOps - White-Label Restaurant SaaS & Complete Source Code (7 Platforms | v4.0.7)"
+        description="Launch your own restaurant tech SaaS with SavoryOps 100% unencrypted source code: Super Admin, Barcode & Tare-Weight POS, Label Studio, Offline Stock Counts, KDS, HRMS & Payroll, Loyalty, Gift Cards, Cashback Wallets, Dedicated Websites, Mobile Apps (v4.0.7) & 40 Reports."
+        primaryKeyword="White-Label Restaurant Management SaaS"
+        canonicalUrl="https://savoryops.com/"
+        faqs={WHITE_LABEL_FAQS}
         keywords={[
+          'white label restaurant software',
+          'restaurant saas source code',
           'restaurant management system',
           'restaurant POS system',
           'POS barcode and weight scale',
           'physical stock count restaurant app',
+          'barcode label studio ZPL bluetooth',
           'dedicated restaurant website',
           'restaurant whatsapp notifications',
           'kitchen display system',
           'KDS software',
           'digital KOT',
           'restaurant HRMS and payroll',
-          'restaurant loyalty and gift cards',
-          'restaurant inventory management',
-          'food cost calculator',
+          'restaurant loyalty gift cards cashback',
+          'customer 360 restaurant CRM',
           'Toast POS alternative',
-          'Square restaurant alternative',
-          'white label restaurant software'
+          'Square restaurant alternative'
         ]}
       />
 
@@ -208,7 +218,7 @@ const AppContent = () => {
 
         {/* Contact Us Page */}
         <Route path="/contact-us" element={<ContactUs />} />
-        <Route path="/contact" element={<ContactUs />} />
+        <Route path="/contact" element={<Navigate to="/contact-us" replace />} />
 
         {/* 301 Redirects to website.savoryops.com for all product/feature/blog URLs */}
         <Route path="/features/*" element={<ExternalRedirectToProductSite />} />

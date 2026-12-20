@@ -171,6 +171,8 @@ const PlatformEcosystem = () => {
                 src={activePlatform.image}
                 alt={activePlatform.name}
                 className="showcase-img"
+                loading="lazy"
+                decoding="async"
               />
               <div className="media-overlay-badge">
                 <span className="pulse-indicator"></span>
