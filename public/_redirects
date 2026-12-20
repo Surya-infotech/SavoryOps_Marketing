@@ -1,7 +1,7 @@
 # ==============================================================================
 # SavoryOps Canonical 301 Redirect Rules
-# Redirects product, features, solutions, alternatives, guides, and blog pages
-# to the live full product website at https://website.savoryops.com
+# Redirects moved product, features, solutions, alternatives, guides, blog,
+# legal, and account pages to https://website.savoryops.com
 # ==============================================================================
 
 # Core Files
@@ -31,6 +31,7 @@
 
 /blog/*  https://website.savoryops.com/blog/:splat  301!
 /blog  https://website.savoryops.com/blog  301!
+/blogs  https://website.savoryops.com/blog  301!
 /Blog/*  https://website.savoryops.com/blog/:splat  301!
 /Blog  https://website.savoryops.com/blog  301!
 
@@ -41,6 +42,7 @@
 
 /faq  https://website.savoryops.com/faq  301!
 /faq/  https://website.savoryops.com/faq  301!
+/faqs  https://website.savoryops.com/faq  301!
 /FAQ  https://website.savoryops.com/faq  301!
 /Faq  https://website.savoryops.com/faq  301!
 
@@ -50,25 +52,32 @@
 
 /upcoming-features  https://website.savoryops.com/upcoming-features  301!
 
-# Local White-Label & Account Redirects
-/SignIn  /  301!
-/Signin  /  301!
-/signin  /  301!
-/SignUp  /  301!
-/Signup  /  301!
-/signup  /  301!
+/why-savoryops  https://website.savoryops.com/why-savoryops  301!
+/Why-SavoryOps  https://website.savoryops.com/why-savoryops  301!
+/why-us  https://website.savoryops.com/why-savoryops  301!
+
+/SignIn  https://website.savoryops.com/signin  301!
+/Signin  https://website.savoryops.com/signin  301!
+/signin  https://website.savoryops.com/signin  301!
+/SignUp  https://website.savoryops.com/signup  301!
+/Signup  https://website.savoryops.com/signup  301!
+/signup  https://website.savoryops.com/signup  301!
+
+/Terms  https://website.savoryops.com/terms-and-conditions  301!
+/terms  https://website.savoryops.com/terms-and-conditions  301!
+/terms-and-conditions  https://website.savoryops.com/terms-and-conditions  301!
+/Privacy  https://website.savoryops.com/privacy-policy  301!
+/privacy  https://website.savoryops.com/privacy-policy  301!
+/privacy-policy  https://website.savoryops.com/privacy-policy  301!
+/data-deletion-policy  https://website.savoryops.com/data-deletion-policy  301!
+/refund-and-cancellation-policy  https://website.savoryops.com/refund-and-cancellation-policy  301!
+/refund-policy  https://website.savoryops.com/refund-and-cancellation-policy  301!
+
+# Local White-Label Aliases
 /Partnership  /contact-us  301!
 /partnership  /contact-us  301!
 /White-Label  /  301!
 /white-label  /  301!
-/Why-SavoryOps  /  301!
-/why-savoryops  /  301!
-/Terms  /contact-us  301!
-/terms-and-conditions  /contact-us  301!
-/Privacy  /contact-us  301!
-/privacy-policy  /contact-us  301!
-/data-deletion-policy  /contact-us  301!
-/refund-and-cancellation-policy  /contact-us  301!
 
 # SPA Fallback for Static Hosting
 /*  /index.html  200

@@ -220,7 +220,7 @@ const AppContent = () => {
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/contact" element={<Navigate to="/contact-us" replace />} />
 
-        {/* 301 Redirects to website.savoryops.com for all product/feature/blog URLs */}
+        {/* 301 Redirects to website.savoryops.com for all product/feature/blog/legal/auth URLs */}
         <Route path="/features/*" element={<ExternalRedirectToProductSite />} />
         <Route path="/features" element={<ExternalRedirectToProductSite />} />
         <Route path="/solutions/*" element={<ExternalRedirectToProductSite />} />
@@ -231,20 +231,27 @@ const AppContent = () => {
         <Route path="/resources" element={<ExternalRedirectToProductSite />} />
         <Route path="/blog/*" element={<ExternalRedirectToProductSite />} />
         <Route path="/blog" element={<ExternalRedirectToProductSite />} />
+        <Route path="/blogs" element={<ExternalRedirectToProductSite />} />
         <Route path="/pricing" element={<ExternalRedirectToProductSite />} />
         <Route path="/faq" element={<ExternalRedirectToProductSite />} />
+        <Route path="/faqs" element={<ExternalRedirectToProductSite />} />
         <Route path="/about-us" element={<ExternalRedirectToProductSite />} />
+        <Route path="/about" element={<ExternalRedirectToProductSite />} />
         <Route path="/upcoming-features" element={<ExternalRedirectToProductSite />} />
+        <Route path="/why-savoryops" element={<ExternalRedirectToProductSite />} />
+        <Route path="/why-us" element={<ExternalRedirectToProductSite />} />
+        <Route path="/privacy-policy" element={<ExternalRedirectToProductSite />} />
+        <Route path="/privacy" element={<ExternalRedirectToProductSite />} />
+        <Route path="/terms-and-conditions" element={<ExternalRedirectToProductSite />} />
+        <Route path="/terms" element={<ExternalRedirectToProductSite />} />
+        <Route path="/data-deletion-policy" element={<ExternalRedirectToProductSite />} />
+        <Route path="/refund-and-cancellation-policy" element={<ExternalRedirectToProductSite />} />
+        <Route path="/refund-policy" element={<ExternalRedirectToProductSite />} />
+        <Route path="/signin" element={<ExternalRedirectToProductSite />} />
+        <Route path="/signup" element={<ExternalRedirectToProductSite />} />
 
-        {/* Local White-Label & Account Redirects */}
-        <Route path="/why-savoryops" element={<Navigate to="/" replace />} />
+        {/* Local White-Label Alias */}
         <Route path="/partnership" element={<Navigate to="/contact-us" replace />} />
-        <Route path="/privacy-policy" element={<Navigate to="/contact-us" replace />} />
-        <Route path="/terms-and-conditions" element={<Navigate to="/contact-us" replace />} />
-        <Route path="/data-deletion-policy" element={<Navigate to="/contact-us" replace />} />
-        <Route path="/refund-and-cancellation-policy" element={<Navigate to="/contact-us" replace />} />
-        <Route path="/signin" element={<Navigate to="/" replace />} />
-        <Route path="/signup" element={<Navigate to="/" replace />} />
 
         {/* Catch-all fallback */}
         <Route path="*" element={<Navigate to="/" replace />} />
