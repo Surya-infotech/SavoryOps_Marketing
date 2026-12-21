@@ -13,7 +13,7 @@ const comparisonRows = [
   {
     feature: 'Dedicated Restaurant Website & Storefront',
     badge: 'Turnkey Asset',
-    savoryOps: '✅ Turnkey dedicated website per restaurant (Auto SSL), visual floor-plan table reservations w/ deposits, VIP Memberships, Loyalty, Gift Cards, Cashback Wallets, 0% commission ordering & Stripe/Razorpay/PayPal checkout.',
+    savoryOps: '✅ Turnkey dedicated website per restaurant (Auto SSL) w/ AI Smart Dish Search & Cart Pairings, visual floor-plan reservations w/ deposits, VIP Memberships, Loyalty, Gift Cards, Cashback Wallets, 0% commission ordering & Stripe/Razorpay/PayPal checkout.',
     demoLink: DEMO_USER_WEBSITE_URL,
     demoLinkText: '🚀 Test Live Restaurant Website (Harbour Blue) ↗',
     foodlay: '❌ Single-page template only. No standalone dedicated restaurant websites per client, no online table reservations, and zero custom domain mapping.',
@@ -51,14 +51,14 @@ const comparisonRows = [
     tabletrack: '❌ Requires dedicated desktop PC running 24/7 or pops web print dialog'
   },
   {
-    feature: '6-in-1 Staff & Customer Mobile Apps (v4.0.7)',
-    savoryOps: '✅ Full React Native/Expo v4.0.7 code: Waiter (Call Alerts & Guest Insights), Cashier (Barcodes, Weight, Shifts, Z-Reports, Gift Cards & Pay-by-QR), Head Chef, Chef, Host (Floor-Plan Bookings), Driver + Offline Stock Counts, HRMS & User App (Bill Pay & Wallets)',
+    feature: '6-in-1 Staff & Customer Mobile Apps (v4.0.8)',
+    savoryOps: '✅ Full React Native/Expo v4.0.8 code: Waiter (AI Upsells, Call Alerts & Guest Insights), Cashier (Barcodes, Weight, AI Upsells, Shifts, Z-Reports, Gift Cards & Pay-by-QR), Head Chef, Chef, Host (Floor-Plan Bookings), Driver + Offline Stock Counts, HRMS & User App (AI Smart Search, Bill Pay & Wallets)',
     foodlay: '❌ Only generic admin/driver; no waiter, host, head chef or cashier shift tools',
     tabletrack: '❌ Customer & Driver source code withheld behind external paywalls'
   },
   {
-    feature: '40 Built-In Reports, HRMS, Loyalty & Fixed Assets',
-    savoryOps: '✅ 40 owner reports (Sales, Gateways, Coupons, Memberships, Loyalty, Gift Card Liability, Cashback, BOM & Assets) + Built-In HRMS/Payroll, Customer 360° & Audit Diffs',
+    feature: '40 Reports, AI Copilot & Insights, HRMS & Fixed Assets',
+    savoryOps: '✅ 40 owner reports + Built-In AI Operations Copilot, Reorder/Demand Insights (1-click POs), AI Copywriter, HRMS/Payroll, Customer 360° & Audit Diffs',
     foodlay: '❌ Promised in delayed v5.0 update; missing accounting & asset reconciliation',
     tabletrack: '❌ Unstyled raw CSV export only; deleting orders wipes audit trail'
   },

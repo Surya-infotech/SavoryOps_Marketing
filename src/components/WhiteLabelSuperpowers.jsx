@@ -31,9 +31,9 @@ const superpowers = [
     tagline: 'Published on YOUR Google Play & App Store',
     desc: 'Publish customized React Native mobile applications on Google Play Store & Apple App Store under your own corporate developer account.',
     bullets: [
-      'Custom package IDs (e.g., com.yourcompany.pos) — v4.0.7 Expo SDK 58',
-      '6-role Crew App w/ Offline Stock Counts, Barcode/Scale Scan & HRMS',
-      'Customer App w/ QR Ordering, Wallets, Floor-Plan Bookings & Bill Pay'
+      'Custom package IDs (e.g., com.yourcompany.pos) — v4.0.8 Expo SDK 58',
+      '6-role Crew App w/ AI Upsells, Offline Stock Counts, Barcodes & HRMS',
+      'Customer App w/ AI Smart Search, QR, Wallets, Floor Plans & Bill Pay'
     ]
   },
   {
@@ -67,7 +67,7 @@ const superpowers = [
     tagline: 'Save Restaurants 30% Delivery Fees',
     desc: 'Empower restaurant clients with direct digital QR ordering, takeaway, and delivery, eliminating the punitive 25-30% commissions charged by delivery aggregators.',
     bullets: [
-      'Commission-free ordering + post-order dine-in Bill Pay (OrderPayBillModal)',
+      'Commission-free ordering w/ AI Smart Search, Cart Pairings & OrderPayBillModal',
       'Built-in Customer 360°, VIP Memberships, Loyalty, Gift Cards & Cashback Wallets',
       'Direct delivery dispatch mode & Floor-Plan reservations with deposits'
     ]

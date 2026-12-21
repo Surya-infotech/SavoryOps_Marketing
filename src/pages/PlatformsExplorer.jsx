@@ -137,11 +137,11 @@ const PlatformsExplorer = () => {
 
   const seoTitle = platformId
     ? `${activePlatform.name} — White-Label Source Code & Specs | SavoryOps`
-    : '7-Platform White-Label Restaurant SaaS & Source Code Explorer | SavoryOps v4.0.7';
+    : '7-Platform White-Label Restaurant SaaS & Source Code Explorer | SavoryOps v4.0.8';
 
   const seoDescription = platformId
     ? `${activePlatform.tagline}. ${activePlatform.description}`
-    : 'Explore all 7 unencrypted SavoryOps v4.0.7 codebases: Super Admin, Owner Barcode/Scale POS & Offline Stock Counts, HRMS, Loyalty/Gift Cards, Dedicated Website, Customer & 6-in-1 Crew Apps, and Node.js/AWS Backend.';
+    : 'Explore all 7 unencrypted SavoryOps v4.0.8 codebases: Super Admin (Gemini/OpenAI AI Settings), Owner AI Copilot & Barcode/Scale POS, Offline Stock Counts, HRMS, Loyalty/Gift Cards, Dedicated AI Website, Mobile Apps, and Node.js/AWS Backend.';
 
   const seoCanonical = platformId
     ? `https://savoryops.com/platforms/${activePlatform.id}`
@@ -178,7 +178,8 @@ const PlatformsExplorer = () => {
           activePlatform.name,
           ...activePlatform.techStack,
           'barcode scale POS stock counts',
-          'waiter cashier chef host driver app v4.0.7',
+          'restaurant AI copilot insights smart search',
+          'waiter cashier chef host driver app v4.0.8',
           '40 built-in restaurant reports'
         ]}
       />
@@ -209,8 +210,8 @@ const PlatformsExplorer = () => {
             Explore Every Feature Across All <span className="glow-gradient-text">7 SavoryOps Platforms</span>
           </h1>
           <p className="contact-subtitle">
-            Inspect the exact modules, 6 staff mobile roles (v4.0.7), 40 built-in owner reports, Barcode/Scale POS &amp; Label Studio,
-            Offline Physical Stock Counts, HRMS &amp; payroll, loyalty/memberships/gift cards/cashback, 2D floor plans, Pay-by-QR, and AWS + MongoDB backend.
+            Inspect the exact modules, 6 staff mobile roles (v4.0.8), AI Copilot &amp; Insights Hub, 40 built-in owner reports,
+            Barcode/Scale POS &amp; Label Studio, Offline Physical Stock Counts, HRMS &amp; payroll, loyalty/gift cards/cashback, and AWS + MongoDB backend.
           </p>
 
           {/* Search Bar across all 7 platforms */}
@@ -220,7 +221,7 @@ const PlatformsExplorer = () => {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search features, reports, roles, or tools (e.g. Stock Count, Barcode, ZPL, HRMS, Cashback, Pay-by-QR)..."
+              placeholder="Search features, reports, roles, or tools (e.g. AI Copilot, Gemini, Stock Count, Barcode, ZPL, HRMS)..."
               className="explorer-search-input"
               aria-label="Search features across all 7 platforms"
             />

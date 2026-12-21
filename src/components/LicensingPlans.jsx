@@ -38,23 +38,23 @@ const LicensingPlans = ({ onSelectTier }) => {
               <div className="feature-group-title">INCLUDED IN THIS LICENSE:</div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete Source Code for All 7 Platforms (Super Admin, Owner Barcode/Scale POS/KDS/HRMS/ERP, Landing Page, Customer Website, User App v4.0.7, 6-in-1 Crew App v4.0.7 &amp; Node.js Server)</span>
+                <span>Complete Source Code for All 7 Platforms (Super Admin w/ AI Config, Owner AI Copilot &amp; Barcode/Scale POS, Landing Page, Customer Website, User App v4.0.8, Crew App v4.0.8 &amp; Node.js Server)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Dedicated Restaurant Website (w/ OrderPayBillModal &amp; Cashback Wallet) + Zero-Login Public POS/KDS/CFD (0ms Sync) + 2D Floor Plan &amp; Pay-by-QR</span>
+                <span>Built-In AI Copilot Drawer, AI Insights Hub (1-Click POs), AI Copywriter, POS AI Upsells &amp; Diner AI Smart Search (Gemini / OpenAI)</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>USB/Camera Barcodes, EAN-13 Scale &amp; Tare Weight, Label Studio (Thermal/ZPL/BT), Offline Stock Counts, HRMS, Loyalty, Gift Cards &amp; 40 Reports</span>
+                <span>Dedicated Website (AI Search, OrderPayBillModal, Cashback), Zero-Login Public POS/KDS/CFD (0ms Sync), 2D Floor Plan &amp; Pay-by-QR</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Node.js/Express API with 4-Tier MongoDB Isolation, AWS Route 53 Auto-DNS, S3/SNS/Lambda, Meta WhatsApp v21.0 &amp; 30+ FCM/Expo Triggers</span>
+                <span>Node.js/Express API with 4-Tier MongoDB Isolation, Gemini/OpenAI AI Engine, AWS Route 53 Auto-DNS, S3/SNS/Lambda, Meta WhatsApp v21.0 &amp; 30+ FCM/Expo Triggers</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>
-                <span>Complete React Native + Expo 58 Mobile Repositories (v4.0.7 User App &amp; 6-Role Crew App w/ Offline Stock Counts, Barcodes &amp; HRMS)</span>
+                <span>Complete React Native + Expo 58 Mobile Repositories (v4.0.8 User App w/ AI Search &amp; 6-Role Crew App w/ AI Upsells, Offline Stock Counts &amp; HRMS) + 40 Reports</span>
               </div>
               <div className="license-feature-item">
                 <span className="check-icon">✓</span>

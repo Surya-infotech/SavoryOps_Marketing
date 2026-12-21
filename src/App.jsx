@@ -69,14 +69,15 @@ const HomePage = ({ selectedTier, handleSelectTier, handleOpenInquiry }) => {
     <main>
       {/* Home SEO Head */}
       <SEOHead
-        title="SavoryOps - White-Label Restaurant SaaS & Complete Source Code (7 Platforms | v4.0.7)"
-        description="Launch your own restaurant tech SaaS with SavoryOps 100% unencrypted source code: Super Admin, Barcode & Tare-Weight POS, Label Studio, Offline Stock Counts, KDS, HRMS & Payroll, Loyalty, Gift Cards, Cashback Wallets, Dedicated Websites, Mobile Apps (v4.0.7) & 40 Reports."
+        title="SavoryOps - White-Label Restaurant SaaS &amp; Complete Source Code (7 Platforms | v4.0.8)"
+        description="Launch your own restaurant tech SaaS with SavoryOps 100% unencrypted source code: Super Admin (Gemini/OpenAI AI Settings), Owner AI Operations Copilot & Insights Hub, Barcode/Scale POS, Label Studio, Offline Stock Counts, KDS, HRMS & Payroll, Loyalty, Gift Cards, Cashback Wallets, AI-Search Websites, Mobile Apps (v4.0.8) & 40 Reports."
         primaryKeyword="White-Label Restaurant Management SaaS"
         canonicalUrl="https://savoryops.com/"
         faqs={WHITE_LABEL_FAQS}
         keywords={[
           'white label restaurant software',
           'restaurant saas source code',
+          'restaurant AI copilot and insights',
           'restaurant management system',
           'restaurant POS system',
           'POS barcode and weight scale',

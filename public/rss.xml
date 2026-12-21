@@ -1,19 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>SavoryOps - White-Label Restaurant SaaS &amp; v4.0.7 Product Releases</title>
+    <title>SavoryOps - White-Label Restaurant SaaS &amp; v4.0.8 Product Releases</title>
     <link>https://savoryops.com/</link>
-    <description>Latest platform releases, architecture modules, and white-label hospitality updates from SavoryOps SaaS (v4.0.7).</description>
+    <description>Latest platform releases, AI Intelligence modules, and white-label hospitality updates from SavoryOps SaaS (v4.0.8).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:15:00 GMT</lastBuildDate>
     <atom:link href="https://savoryops.com/rss.xml" rel="self" type="application/rss+xml" />
 
     <item>
-      <title>SavoryOps v4.0.7: Barcode &amp; EAN-13 Scale POS, Label Studio &amp; Offline Stock Counts</title>
+      <title>SavoryOps v4.0.8: AI Operations Copilot, Insights Hub (1-Click POs) &amp; Smart Search</title>
+      <link>https://savoryops.com/platforms/owner-panel</link>
+      <guid isPermaLink="true">https://savoryops.com/platforms/owner-panel#v408-ai-copilot-suite</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Introduces Gemini/OpenAI Super Admin AI Settings, Owner AI Copilot Drawer, AI Insights Hub (Reorder/Demand/Anomaly/Staffing with 1-click Draft POs), AI Menu & Campaign Copywriters, POS & Crew App AI Upsell Strip, and Customer AI Smart Dish Search & Cart Recommendations.]]></description>
+    </item>
+
+    <item>
+      <title>SavoryOps Barcode &amp; EAN-13 Scale POS, Label Studio &amp; Offline Stock Counts</title>
       <link>https://savoryops.com/platforms/owner-panel</link>
       <guid isPermaLink="true">https://savoryops.com/platforms/owner-panel#v407-barcodes-stock-counts</guid>
       <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
-      <description><![CDATA[Introduces USB/camera barcode scanning, EAN-13 scale parsing, tare-weight selling (kg/g/lb), ZPL/Bluetooth Barcode Label Studio, and blind-permission Physical Stock Counts with offline mobile camera scanning in Employee App v4.0.7.]]></description>
+      <description><![CDATA[USB/camera barcode scanning, EAN-13 scale parsing, tare-weight selling (kg/g/lb), ZPL/Bluetooth Barcode Label Studio, and blind-permission Physical Stock Counts with offline mobile camera scanning in Employee App.]]></description>
     </item>
 
     <item>
@@ -21,15 +29,15 @@
       <link>https://savoryops.com/platforms/customer-website</link>
       <guid isPermaLink="true">https://savoryops.com/platforms/customer-website#order-pay-bill-wallets</guid>
       <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Guests on Dedicated Restaurant Websites and Customer Mobile App v4.0.7 can now settle open dine-in bills directly using Membership Perks, Coupons, Loyalty Rewards, Signed-QR Gift Cards, Cashback Wallets, and Stripe/Razorpay/PayPal.]]></description>
+      <description><![CDATA[Guests on Dedicated Restaurant Websites and Customer Mobile App v4.0.8 can settle open dine-in bills directly using Membership Perks, Coupons, Loyalty Rewards, Signed-QR Gift Cards, Cashback Wallets, and Stripe/Razorpay/PayPal.]]></description>
     </item>
 
     <item>
-      <title>6-in-1 Employee Crew App v4.0.7: Guest Insights, Pay-by-QR &amp; HRMS Self-Service</title>
+      <title>6-in-1 Employee Crew App v4.0.8: AI Upsells, Guest Insights, Pay-by-QR &amp; HRMS</title>
       <link>https://savoryops.com/platforms/employee-app</link>
-      <guid isPermaLink="true">https://savoryops.com/platforms/employee-app#v407-crew-app</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Adapts across Waiter, Cashier, Head Chef, Chef, Host, and Delivery Driver with Customer 360 Guest Insights, Pay-by-QR links, POS Gift Card issuance, Floor-Plan Reservations, Time Clock, Schedules, and Payslips.]]></description>
+      <guid isPermaLink="true">https://savoryops.com/platforms/employee-app#v408-crew-app</guid>
+      <pubDate>Mon, 21 Dec 2026 14:30:00 GMT</pubDate>
+      <description><![CDATA[Adapts across Waiter, Cashier, Head Chef, Chef, Host, and Delivery Driver with AI Upsell Strip pairings, Customer 360 Guest Insights, Pay-by-QR links, POS Gift Card issuance, Floor-Plan Reservations, Time Clock, Schedules, and Payslips.]]></description>
     </item>
 
     <item>
@@ -37,15 +45,7 @@
       <link>https://savoryops.com/platforms/owner-panel</link>
       <guid isPermaLink="true">https://savoryops.com/platforms/owner-panel#40-reports-customer-360</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Adds Gateway Transactions, Coupon Usage, Membership, Loyalty, Gift Card Liability, and Cashback Wallet reports alongside 7-Day x 16-Hour Table Occupancy Heatmaps and 1-click Customer 360 PDF exports.]]></description>
-    </item>
-
-    <item>
-      <title>Multi-Tenant Super Admin Panel &amp; Node.js AWS Cloud Core Architecture</title>
-      <link>https://savoryops.com/platforms/super-admin</link>
-      <guid isPermaLink="true">https://savoryops.com/platforms/super-admin#saas-governance</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
-      <description><![CDATA[Live MRR/ARR/NRR analytics, 1-click tenant impersonation, paid add-ons, PDF tax invoices, Before/After audit diffs, AWS Route 53 auto-DNS, and Meta WhatsApp Cloud API v21.0 notifications.]]></description>
+      <description><![CDATA[Includes Gateway Transactions, Coupon Usage, Membership, Loyalty, Gift Card Liability, and Cashback Wallet reports alongside 7-Day x 16-Hour Table Occupancy Heatmaps and 1-click Customer 360 PDF exports.]]></description>
     </item>
   </channel>
 </rss>

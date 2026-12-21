@@ -18,7 +18,7 @@ const Hero = ({ onInquire }) => {
         <div className="hero-pill-badge">
           <span className="pill-dot"></span>
           <span>100% Unencrypted Source Code • 7 Complete Codebases Included</span>
-          <span className="pill-tag">v4.0.7 Ready</span>
+          <span className="pill-tag">v4.0.8 Ready</span>
         </div>
 
         {/* Main Heading */}
@@ -28,10 +28,10 @@ const Hero = ({ onInquire }) => {
 
         {/* Subtitle */}
         <p className="hero-subtitle">
-          Acquire the complete unencrypted source code for <strong>SavoryOps SaaS</strong>—a 7-platform restaurant technology suite:
-          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager Barcode/Scale Web POS, KDS, Stock Counts &amp; HRMS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
-          <strong> Dedicated Custom-Domain Restaurant Websites</strong>, <strong>Customer QR, Wallet &amp; Bill-Pay App</strong>, <strong>6-in-1 Adaptive Crew App</strong>, and
-          <strong> Multi-Tenant Node.js + AWS Cloud Backend</strong>. Zero royalties, 100% IP ownership, and custom development available on demand.
+          Acquire the complete unencrypted source code for <strong>SavoryOps SaaS</strong>—a 7-platform AI-powered restaurant technology suite:
+          <strong> Super Admin SaaS Panel</strong>, <strong>Owner &amp; Manager AI Copilot, Barcode/Scale POS, KDS, Stock Counts &amp; HRMS/ERP</strong>, <strong>SaaS Acquisition Landing Page</strong>,
+          <strong> Dedicated AI-Search Restaurant Websites</strong>, <strong>Customer QR, Wallet &amp; Bill-Pay App (v4.0.8)</strong>, <strong>6-in-1 Adaptive Crew App (v4.0.8)</strong>, and
+          <strong> Multi-Tenant Node.js + Gemini/OpenAI + AWS Backend</strong>. Zero royalties, 100% IP ownership, and custom development available on demand.
         </p>
 
         {/* Action Buttons */}
@@ -62,8 +62,8 @@ const Hero = ({ onInquire }) => {
           </div>
           <div className="stat-card">
             <span className="stat-number">6 Roles · 40 Reports</span>
-            <span className="stat-label">Deep Hospitality ERP</span>
-            <span className="stat-sub">Stock Counts, Barcodes, HRMS, Loyalty &amp; Gift Cards</span>
+            <span className="stat-label">AI-Powered Hospitality ERP</span>
+            <span className="stat-sub">AI Copilot, Stock Counts, Barcodes, HRMS &amp; Loyalty</span>
           </div>
           <div className="stat-card">
             <span className="stat-number">$0 Surcharges</span>
@@ -91,8 +91,8 @@ const Hero = ({ onInquire }) => {
             <div className="floating-badge badge-pos">
               <span className="pulse-indicator"></span>
               <div>
-                <strong>Owner Barcode POS &amp; 0ms CFD</strong>
-                <p>Scale/Tare, Split-Tender, Stock Counts &amp; 40 Reports</p>
+                <strong>Owner AI Copilot &amp; 0ms CFD</strong>
+                <p>AI Upsells, Barcode/Scale, Stock Counts &amp; 40 Reports</p>
               </div>
             </div>
 
@@ -107,8 +107,8 @@ const Hero = ({ onInquire }) => {
             <div className="floating-badge badge-qr">
               <span className="pulse-indicator"></span>
               <div>
-                <strong>QR, Wallets &amp; Bill Pay</strong>
-                <p>Dedicated Website + Customer App v4.0.7</p>
+                <strong>AI Search, Wallets &amp; Bill Pay</strong>
+                <p>Dedicated Website + Customer App v4.0.8</p>
               </div>
             </div>
 
@@ -142,7 +142,8 @@ const Hero = ({ onInquire }) => {
             <span className="tech-badge">Vite 6–8</span>
             <span className="tech-badge">Node.js + Express 4.22</span>
             <span className="tech-badge">MongoDB Multi-DB</span>
-            <span className="tech-badge">React Native 0.88 + Expo 58 (v4.0.7)</span>
+            <span className="tech-badge">Gemini &amp; OpenAI AI Copilot</span>
+            <span className="tech-badge">React Native 0.88 + Expo 58 (v4.0.8)</span>
             <span className="tech-badge">BroadcastChannel + FCM/Expo Push</span>
             <span className="tech-badge">Stripe · Razorpay · PayPal + Pay-by-QR</span>
             <span className="tech-badge">USB/Camera Barcodes + ZPL &amp; Bluetooth ESC/POS</span>

@@ -208,7 +208,7 @@ const Navbar = ({ onOpenInquiry }) => {
     {
       icon: '⚡',
       title: '6-Step Cross-Platform Sync Flow',
-      desc: 'QR & Wallets → Module Gates/BOM → KOT/CFD/Barcodes → Stock Counts & MRR',
+      desc: 'AI Search & Wallets → Module Gates/BOM → AI Upsells/KOT/Barcodes → AI Insights & MRR',
       targetId: 'workflow'
     },
     {

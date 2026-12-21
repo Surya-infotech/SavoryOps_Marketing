@@ -166,8 +166,8 @@ const DedicatedWebsiteAndNotifications = () => {
               <div className="web-feature-item">
                 <span className="check-icon-gold">✓</span>
                 <div>
-                  <strong>0% Commission Storefront, Wallets &amp; Post-Order Bill Pay:</strong>
-                  <p>Save 25%–30% in aggregator fees with Stripe/Razorpay/PayPal checkout, VIP Membership perks, Loyalty, Signed-QR Gift Cards, Cashback Wallets &amp; active dine-in OrderPayBillModal.</p>
+                  <strong>0% Commission AI Storefront, Wallets &amp; Post-Order Bill Pay:</strong>
+                  <p>Save 25%–30% in aggregator fees with AI Smart Dish Search, AI Cart Pairings, Stripe/Razorpay/PayPal checkout, VIP Membership perks, Loyalty, Signed-QR Gift Cards, Cashback Wallets &amp; active dine-in OrderPayBillModal.</p>
                 </div>
               </div>
 
